@@ -1,5 +1,5 @@
 VPN Builder stats summary
-Generated at: 2026-12-18 22:16:35 MSK
+Generated at: 2026-12-19 01:53:30 MSK
 
 ====================================================================
 RAW GROUPS
@@ -9,126 +9,131 @@ RAW GROUPS
 📊 RAW white_cidr
 ────────────────────────────────────────────────────────────────────
 Всего конфигов: 88
-Уникальных строк: 46
-Уникальных host:port: 5
-Уникальных backend: 3
-Anycast: 54
-Unknown country: 4
+Уникальных строк: 50
+Уникальных host:port: 6
+Уникальных backend: 4
+Anycast: 42
+Unknown country: 12
 
 Топ стран:
-  🌐 Anycast: 54
-  Bulgaria: 30
-  Unknown: 4
+  🌐 Anycast: 42
+  Bulgaria: 34
+  Unknown: 12
 
 Топ SNI:
-  dearsail.com: 46
-  smallyak.com: 38
-  cdn.study.golangwikito.cfd: 4
+  dearsail.com: 40
+  smallyak.com: 36
+  dl.google.com: 8
+  stream.study.golangwikito.cfd: 4
 
 Топ портов:
-  443: 46
-  2053: 38
+  443: 40
+  2053: 36
+  9881: 8
   8443: 4
 
 Топ схем:
   vless: 88
 
 Топ transport:
-  xhttp: 50
-  ws: 38
+  xhttp: 44
+  ws: 36
+  grpc: 8
 
 Топ security:
-  tls: 84
-  reality: 4
+  tls: 76
+  reality: 12
 
 ────────────────────────────────────────────────────────────────────
 📊 RAW white_vless
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 27
-Уникальных строк: 27
-Уникальных host:port: 3
-Уникальных backend: 2
-Anycast: 8
-Unknown country: 4
+Всего конфигов: 32
+Уникальных строк: 32
+Уникальных host:port: 4
+Уникальных backend: 3
+Anycast: 3
+Unknown country: 12
 
 Топ стран:
-  Bulgaria: 15
-  🌐 Anycast: 8
-  Unknown: 4
+  Bulgaria: 17
+  Unknown: 12
+  🌐 Anycast: 3
 
 Топ SNI:
-  dearsail.com: 23
-  cdn.study.golangwikito.cfd: 4
+  dearsail.com: 20
+  dl.google.com: 8
+  stream.study.golangwikito.cfd: 4
 
 Топ портов:
-  443: 23
+  443: 20
+  9881: 8
   8443: 4
 
 Топ схем:
-  vless: 27
+  vless: 32
 
 Топ transport:
-  xhttp: 27
+  xhttp: 24
+  grpc: 8
 
 Топ security:
-  tls: 23
-  reality: 4
+  tls: 20
+  reality: 12
 
 ────────────────────────────────────────────────────────────────────
 📊 RAW black_all
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 804
-Уникальных строк: 670
-Уникальных host:port: 167
-Уникальных backend: 263
-Anycast: 340
-Unknown country: 293
+Всего конфигов: 1043
+Уникальных строк: 905
+Уникальных host:port: 260
+Уникальных backend: 463
+Anycast: 129
+Unknown country: 414
 
 Топ стран:
-  🌐 Anycast: 340
-  Unknown: 293
-  United States: 152
-  Poland: 11
+  United States: 483
+  Unknown: 414
+  🌐 Anycast: 129
+  Poland: 8
   Finland: 5
   Germany: 2
-  Japan: 1
+  Netherlands: 2
 
 Топ SNI:
-  site.check-looks.space: 50
-  adheres-scruple.quick-cdn.net: 37
-  grimness-backlogs.cdn-content.com: 34
-  bounded-crammed.video-streams.org: 31
-  barbered-mattocks.video-streams.org: 31
-  ghosts-spasm.quick-cdn.net: 29
-  minimize-evenness.cdn-content.com: 29
-  piracy-android.video-streams.org: 28
-  guessable-turnpikes.cdn-content.com: 15
-  wryly-messiest.video-streams.org: 12
+  site.check-looks.space: 65
+  jp3.yohototo.top: 13
+  b1.j-7.de5.net: 12
+  n1.x99999999x-s.kdns.fr: 11
+  r2.w-9.de5.net: 11
+  55661dt.nl9.hopnode.icu: 10
+  y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc: 10
+  b3.j-7.de5.net: 8
+  u1.000000805.kdns.fr: 8
+  sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc: 8
 
 Топ портов:
-  443: 562
-  2083: 56
-  52014: 4
+  443: 664
+  2083: 73
   2053: 4
-  2095: 1
+  3746: 1
 
 Топ схем:
-  vless: 625
-  vmess: 177
+  vless: 740
+  vmess: 301
   trojan: 2
 
 Топ transport:
-  ws: 348
-  xhttp: 229
-  tcp: 208
-  raw: 11
-  grpc: 7
+  xhttp: 590
+  tcp: 320
+  ws: 116
+  grpc: 10
+  raw: 6
   httpupgrade: 1
 
 Топ security:
-  tls: 563
-  none: 178
-  reality: 63
+  tls: 697
+  none: 303
+  reality: 43
 
 ====================================================================
 FINAL GROUPS
@@ -137,70 +142,76 @@ FINAL GROUPS
 ────────────────────────────────────────────────────────────────────
 📊 white_cidr
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 5
-Уникальных строк: 5
-Уникальных host:port: 5
-Уникальных backend: 3
+Всего конфигов: 6
+Уникальных строк: 6
+Уникальных host:port: 6
+Уникальных backend: 4
 Anycast: 2
-Unknown country: 1
+Unknown country: 2
 
 Топ стран:
   Bulgaria: 2
   🌐 Anycast: 2
-  Unknown: 1
+  Unknown: 2
 
 Топ SNI:
   dearsail.com: 2
   smallyak.com: 2
-  cdn.study.golangwikito.cfd: 1
+  stream.study.golangwikito.cfd: 1
+  dl.google.com: 1
 
 Топ портов:
   443: 2
   2053: 2
   8443: 1
+  9881: 1
 
 Топ схем:
-  vless: 5
+  vless: 6
 
 Топ transport:
   xhttp: 3
   ws: 2
+  grpc: 1
 
 Топ security:
   tls: 4
-  reality: 1
+  reality: 2
 
 ────────────────────────────────────────────────────────────────────
 📊 white_vless
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 3
-Уникальных строк: 3
-Уникальных host:port: 3
-Уникальных backend: 2
+Всего конфигов: 4
+Уникальных строк: 4
+Уникальных host:port: 4
+Уникальных backend: 3
 Anycast: 0
-Unknown country: 1
+Unknown country: 2
 
 Топ стран:
   Bulgaria: 2
-  Unknown: 1
+  Unknown: 2
 
 Топ SNI:
   dearsail.com: 2
-  cdn.study.golangwikito.cfd: 1
+  stream.study.golangwikito.cfd: 1
+  dl.google.com: 1
 
 Топ портов:
   443: 2
   8443: 1
+  9881: 1
 
 Топ схем:
-  vless: 3
+  vless: 4
 
 Топ transport:
   xhttp: 3
+  grpc: 1
 
 Топ security:
   tls: 2
-  reality: 1
+  reality: 2
 
 ────────────────────────────────────────────────────────────────────
 📊 black_all
@@ -208,156 +219,155 @@ Unknown country: 1
 Всего конфигов: 140
 Уникальных строк: 140
 Уникальных host:port: 140
-Уникальных backend: 112
-Anycast: 38
-Unknown country: 36
+Уникальных backend: 140
+Anycast: 10
+Unknown country: 20
 
 Топ стран:
-  United States: 57
-  🌐 Anycast: 38
-  Unknown: 36
-  Poland: 5
+  United States: 100
+  Unknown: 20
+  🌐 Anycast: 10
+  Poland: 4
+  Germany: 2
+  Netherlands: 2
   Finland: 2
-  Germany: 1
-  Japan: 1
 
 Топ SNI:
-  jp3.yohototo.top: 4
-  site.check-looks.space: 4
-  grimness-backlogs.cdn-content.com: 4
-  ghosts-spasm.quick-cdn.net: 4
-  adheres-scruple.quick-cdn.net: 3
-  b1.j-7.de5.net: 3
-  smallyak.com: 3
-  cloudflare.com: 3
-  ws.holograms.media: 3
-  s9.taiwan-3.ccwu.cc: 2
+  lay-prairie-corporation-lines.trycloudflare.com: 1
+  u6.y29o.kdns.fr: 1
+  e2.vertexcdn.top: 1
+  19636dx.pl6.hopnode.icu: 1
+  c53d64t.fi17.mirabelt.icu: 1
+  cache.loyalsmile.net: 1
+  y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc: 1
+  n1.w-8.de5.net: 1
+  x0.j-9.de5.net: 1
+  f9.w-2.de5.net: 1
 
 Топ портов:
-  443: 127
-  2083: 6
-  2053: 4
-  52014: 3
+  443: 132
+  2083: 5
+  2053: 2
+  3746: 1
 
 Топ схем:
-  vless: 139
-  trojan: 1
+  vless: 140
 
 Топ transport:
-  xhttp: 83
-  ws: 44
-  raw: 5
-  tcp: 5
-  grpc: 3
+  xhttp: 119
+  ws: 12
+  grpc: 5
+  tcp: 2
+  raw: 2
 
 Топ security:
-  tls: 122
-  reality: 18
+  tls: 130
+  reality: 8
+  none: 2
 
 ────────────────────────────────────────────────────────────────────
 📊 pool
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 144
-Уникальных строк: 144
-Уникальных host:port: 144
-Уникальных backend: 114
-Anycast: 39
-Unknown country: 37
+Всего конфигов: 146
+Уникальных строк: 146
+Уникальных host:port: 146
+Уникальных backend: 143
+Anycast: 12
+Unknown country: 22
 
 Топ стран:
-  United States: 57
-  🌐 Anycast: 39
-  Unknown: 37
-  Poland: 5
+  United States: 100
+  Unknown: 22
+  🌐 Anycast: 12
+  Poland: 4
   Bulgaria: 2
   Finland: 2
-  Germany: 1
-  Japan: 1
+  Germany: 2
+  Netherlands: 2
 
 Топ SNI:
-  smallyak.com: 5
-  ghosts-spasm.quick-cdn.net: 4
-  site.check-looks.space: 4
-  jp3.yohototo.top: 4
-  grimness-backlogs.cdn-content.com: 3
-  cloudflare.com: 3
-  adheres-scruple.quick-cdn.net: 3
-  b1.j-7.de5.net: 3
-  ws.holograms.media: 3
+  smallyak.com: 3
   dearsail.com: 2
+  dl.google.com: 1
+  stream.study.golangwikito.cfd: 1
+  r8.w-8.de5.net: 1
+  n4.0sg.kdns.fr: 1
+  relieved-alexia-voice-google-7eb68f94.koyeb.app: 1
+  u5.y29o.kdns.fr: 1
+  u9.000000805.kdns.fr: 1
+  n2.0sg.kdns.fr: 1
 
 Топ портов:
-  443: 128
-  2053: 6
-  2083: 6
-  52014: 3
+  443: 134
+  2083: 5
+  2053: 4
+  9881: 1
   8443: 1
+  3746: 1
 
 Топ схем:
-  vless: 143
-  trojan: 1
+  vless: 146
 
 Топ transport:
-  xhttp: 86
-  ws: 45
-  raw: 5
-  tcp: 5
-  grpc: 3
+  xhttp: 122
+  ws: 14
+  grpc: 6
+  tcp: 2
+  raw: 2
 
 Топ security:
-  tls: 125
-  reality: 19
+  tls: 134
+  reality: 10
+  none: 2
 
 ────────────────────────────────────────────────────────────────────
 📊 mixed
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 57
-Уникальных строк: 57
-Уникальных host:port: 57
-Уникальных backend: 49
-Anycast: 18
-Unknown country: 13
+Всего конфигов: 59
+Уникальных строк: 59
+Уникальных host:port: 59
+Уникальных backend: 57
+Anycast: 8
+Unknown country: 11
 
 Топ стран:
-  United States: 20
-  🌐 Anycast: 18
-  Unknown: 13
-  Poland: 3
+  United States: 36
+  Unknown: 11
+  🌐 Anycast: 8
   Bulgaria: 2
-  Germany: 1
+  Poland: 2
 
 Топ SNI:
   smallyak.com: 2
   dearsail.com: 2
-  lay-prairie-corporation-lines.trycloudflare.com: 2
-  cloudflare.com: 2
-  site.check-looks.space: 2
-  d7.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc: 2
-  ghosts-spasm.quick-cdn.net: 2
-  ws.holograms.media: 2
-  cdn.study.golangwikito.cfd: 1
-  n6.w-8.de5.net: 1
+  stream.study.golangwikito.cfd: 1
+  dl.google.com: 1
+  cf.meiqiu816.top: 1
+  b9.j-7.de5.net: 1
+  ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc: 1
+  n8.0sg.kdns.fr: 1
+  u9.0k0.ccwu.cc: 1
+  n6.0sg.kdns.fr: 1
 
 Топ портов:
-  443: 48
-  2083: 4
+  443: 52
+  2083: 3
   2053: 2
-  52014: 2
   8443: 1
+  9881: 1
 
 Топ схем:
-  vless: 57
+  vless: 59
 
 Топ transport:
-  xhttp: 31
-  ws: 20
-  tcp: 4
-  raw: 1
+  xhttp: 48
+  ws: 9
   grpc: 1
+  raw: 1
 
 Топ security:
-  tls: 47
-  reality: 10
+  tls: 55
+  reality: 4
 
 ────────────────────────────────────────────────────────────────────
 📊 lte
@@ -365,7 +375,7 @@ Unknown country: 13
 Всего конфигов: 25
 Уникальных строк: 25
 Уникальных host:port: 25
-Уникальных backend: 24
+Уникальных backend: 25
 Anycast: 0
 Unknown country: 0
 
@@ -373,16 +383,16 @@ Unknown country: 0
   United States: 25
 
 Топ SNI:
-  s9.taiwan-3.ccwu.cc: 2
-  s3.taiwan-3.ccwu.cc: 1
-  u8.0k0.ccwu.cc: 1
-  hh.1xu.ccwu.cc: 1
-  u5.0k0.ccwu.cc: 1
-  f7.w-2.de5.net: 1
-  f4.w-2.de5.net: 1
-  x0.j-9.de5.net: 1
-  t3.w-9.de5.net: 1
-  r0.w-9.de5.net: 1
+  bbb.1111-08.ccwu.cc: 1
+  r3.w-9.de5.net: 1
+  u3.y29o.kdns.fr: 1
+  u4.000000805.kdns.fr: 1
+  r.r0-4.cc.cd: 1
+  n2.0sg.kdns.fr: 1
+  sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc: 1
+  qqqq.bn-02.kdns.fr: 1
+  rrrr.r0-4.cc.cd: 1
+  ssssss.qw14.kdns.fr: 1
 
 Топ портов:
   443: 25
@@ -399,58 +409,59 @@ Unknown country: 0
 ====================================================================
 🌍 GLOBAL SUMMARY
 ====================================================================
-Всего конфигов: 374
-Уникальных строк: 145
-Уникальных host:port: 145
-Уникальных backend: 114
-Anycast: 97
-Unknown country: 88
+Всего конфигов: 380
+Уникальных строк: 146
+Уникальных host:port: 146
+Уникальных backend: 143
+Anycast: 32
+Unknown country: 57
 
 Топ стран:
-  United States: 159
-  🌐 Anycast: 97
-  Unknown: 88
-  Poland: 13
+  United States: 261
+  Unknown: 57
+  🌐 Anycast: 32
+  Poland: 10
   Bulgaria: 8
+  Germany: 4
+  Netherlands: 4
   Finland: 4
-  Germany: 3
-  Japan: 2
 
 Топ SNI:
-  smallyak.com: 12
-  site.check-looks.space: 10
-  ghosts-spasm.quick-cdn.net: 10
-  jp3.yohototo.top: 9
   dearsail.com: 8
-  cloudflare.com: 8
-  ws.holograms.media: 8
-  adheres-scruple.quick-cdn.net: 7
-  grimness-backlogs.cdn-content.com: 7
-  b1.j-7.de5.net: 7
-  s9.taiwan-3.ccwu.cc: 6
-  lay-prairie-corporation-lines.trycloudflare.com: 6
-  d7.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc: 6
-  minimize-evenness.cdn-content.com: 5
-  20.94.203.228.nip.io: 5
+  smallyak.com: 8
+  stream.study.golangwikito.cfd: 4
+  dl.google.com: 4
+  f9.w-2.de5.net: 4
+  aaaaaaa.333333331.xyz: 4
+  bbb.1111-08.ccwu.cc: 4
+  rrrr.r0-4.cc.cd: 4
+  u4.000000805.kdns.fr: 4
+  ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc: 4
+  r4.w-9.de5.net: 4
+  ssss.22299999.xyz: 4
+  cache.loyalsmile.net: 3
+  sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc: 3
+  l3.j-9.de5.net: 3
 
 Топ портов:
-  443: 332
-  2083: 16
-  2053: 14
-  52014: 8
+  443: 347
+  2083: 13
+  2053: 10
   8443: 4
+  9881: 4
+  3746: 2
 
 Топ схем:
-  vless: 372
-  trojan: 2
+  vless: 380
 
 Топ transport:
-  xhttp: 231
-  ws: 111
-  tcp: 14
-  raw: 11
-  grpc: 7
+  xhttp: 320
+  ws: 37
+  grpc: 14
+  raw: 5
+  tcp: 4
 
 Топ security:
-  tls: 325
-  reality: 49
+  tls: 350
+  reality: 26
+  none: 4
