@@ -1,5 +1,5 @@
 VPN Builder stats summary
-Generated at: 2026-12-24 12:28:30 MSK
+Generated at: 2026-12-24 19:53:43 MSK
 
 ====================================================================
 RAW GROUPS
@@ -8,155 +8,168 @@ RAW GROUPS
 ────────────────────────────────────────────────────────────────────
 📊 RAW white_cidr
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 46
-Уникальных строк: 31
-Уникальных host:port: 7
-Уникальных backend: 7
-Anycast: 30
-Unknown country: 4
+Всего конфигов: 184
+Уникальных строк: 180
+Уникальных host:port: 44
+Уникальных backend: 28
+Anycast: 24
+Unknown country: 48
 
 Топ стран:
-  🌐 Anycast: 30
-  United States: 6
-  Russia: 5
-  Unknown: 4
-  Bulgaria: 1
+  Unknown: 48
+  United States: 32
+  Germany: 28
+  🌐 Anycast: 24
+  Netherlands: 20
+  France: 16
+  Poland: 16
 
 Топ SNI:
-  onf.ru: 10
-  ligastavok.ru: 10
-  passport.yandex.ru: 10
-  entry20.hagrid-connected.com: 5
-  ru06.importekb.ru: 5
-  github.com: 5
-  rivernova.top: 1
+  45.146.164.245: 80
+  82.202.129.184: 64
+  fi.plenka-archive.com: 8
+  static.dotameridian.com: 8
+  autobalancer.google.com: 8
+  us.google.com: 8
+  gazzz.rottshieldsons.pics: 4
+  entry20.hagrid-connected.com: 4
 
 Топ портов:
-  10454: 10
-  10488: 10
-  10451: 10
-  443: 10
-  8443: 5
-  54183: 1
+  443: 12
+  18443: 8
+  19456: 8
+  19457: 8
+  19458: 8
+  19452: 8
+  19468: 8
+  19469: 8
+  19455: 8
+  2053: 8
 
 Топ схем:
-  vless: 45
-  hysteria2: 1
+  vless: 184
 
 Топ transport:
-  tcp: 46
+  xhttp: 80
+  tcp: 76
+  grpc: 28
 
 Топ security:
-  reality: 40
-  tls: 5
-  none: 1
+  reality: 168
+  tls: 16
 
 ────────────────────────────────────────────────────────────────────
 📊 RAW white_vless
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 26
-Уникальных строк: 26
-Уникальных host:port: 6
-Уникальных backend: 6
-Anycast: 15
-Unknown country: 4
+Всего конфигов: 150
+Уникальных строк: 150
+Уникальных host:port: 44
+Уникальных backend: 28
+Anycast: 18
+Unknown country: 39
 
 Топ стран:
-  🌐 Anycast: 15
-  United States: 6
-  Unknown: 4
-  Bulgaria: 1
+  Unknown: 39
+  Germany: 25
+  United States: 24
+  🌐 Anycast: 18
+  Netherlands: 16
+  France: 14
+  Poland: 14
 
 Топ SNI:
-  entry20.hagrid-connected.com: 5
-  onf.ru: 5
-  ru06.importekb.ru: 5
-  ligastavok.ru: 5
-  passport.yandex.ru: 5
-  rivernova.top: 1
+  45.146.164.245: 61
+  82.202.129.184: 58
+  static.dotameridian.com: 7
+  autobalancer.google.com: 7
+  us.google.com: 6
+  fi.plenka-archive.com: 4
+  gazzz.rottshieldsons.pics: 4
+  entry20.hagrid-connected.com: 3
 
 Топ портов:
-  443: 10
-  10454: 5
-  10488: 5
-  10451: 5
-  54183: 1
+  18443: 7
+  19456: 7
+  19457: 7
+  19458: 7
+  19452: 7
+  19468: 7
+  19469: 7
+  19455: 7
+  2053: 7
+  2083: 7
 
 Топ схем:
-  vless: 25
-  hysteria2: 1
+  vless: 150
 
 Топ transport:
-  tcp: 26
+  xhttp: 67
+  tcp: 60
+  grpc: 23
 
 Топ security:
-  reality: 20
-  tls: 5
-  none: 1
+  reality: 136
+  tls: 14
 
 ────────────────────────────────────────────────────────────────────
 📊 RAW black_all
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 622
-Уникальных строк: 488
-Уникальных host:port: 138
-Уникальных backend: 247
-Anycast: 184
-Unknown country: 215
+Всего конфигов: 482
+Уникальных строк: 365
+Уникальных host:port: 95
+Уникальных backend: 191
+Anycast: 98
+Unknown country: 262
 
 Топ стран:
-  Unknown: 215
-  🌐 Anycast: 184
-  United States: 91
-  Estonia: 34
-  Germany: 31
+  Unknown: 262
+  🌐 Anycast: 98
+  Germany: 28
+  Estonia: 25
   Poland: 21
-  Israel: 11
-  Netherlands: 11
-  Finland: 9
-  Switzerland: 8
+  United States: 16
+  Lithuania: 10
+  Switzerland: 7
+  Netherlands: 6
+  Israel: 3
 
 Топ SNI:
+  jp3.yohototo.top: 24
   usa.fortunate.de5.net: 20
-  dh4vwwgmsx80v.cloudfront.net: 17
-  jp3.yohototo.top: 17
   uk.safebridge.ir: 16
-  55661dt.nl9.hopnode.icu: 13
-  4cbbbbt.nl28.hopnode.icu: 13
-  cli3199.gb2-dkads.wcloud.su: 12
-  52ca57t.fi25.corvelin.icu: 11
-  site.check-looks.space: 11
+  55661dt.nl9.hopnode.icu: 16
+  site.check-looks.space: 12
   ws.holograms.media: 11
+  494bbfx.de38.lindqvist.icu: 10
+  abibas.nl.eu.org: 9
+  52ca57t.fi25.corvelin.icu: 9
+  freenettunneling.sahanwickraramasinghe.tech: 8
 
 Топ портов:
-  443: 395
-  8443: 50
-  2083: 16
-  25003: 4
-  4075: 3
-  7443: 2
-  2096: 2
-  25014: 2
-  8444: 2
-  25005: 2
+  443: 244
+  8443: 27
+  2083: 17
+  61374: 3
+  2096: 3
+  2053: 3
+  20230: 1
 
 Топ схем:
-  vless: 467
-  vmess: 142
-  trojan: 9
-  hysteria2: 4
+  vless: 297
+  vmess: 184
+  trojan: 1
 
 Топ transport:
-  tcp: 248
-  ws: 188
-  xhttp: 99
-  grpc: 81
-  raw: 6
+  tcp: 268
+  ws: 100
+  xhttp: 80
+  grpc: 29
+  raw: 5
 
 Топ security:
-  tls: 251
-  reality: 225
-  none: 146
+  none: 184
+  reality: 169
+  tls: 129
 
 ====================================================================
 FINAL GROUPS
@@ -165,276 +178,290 @@ FINAL GROUPS
 ────────────────────────────────────────────────────────────────────
 📊 white_cidr
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 7
-Уникальных строк: 7
-Уникальных host:port: 7
-Уникальных backend: 7
-Anycast: 3
-Unknown country: 1
+Всего конфигов: 44
+Уникальных строк: 44
+Уникальных host:port: 44
+Уникальных backend: 28
+Anycast: 5
+Unknown country: 11
 
 Топ стран:
-  🌐 Anycast: 3
-  Russia: 1
-  United States: 1
-  Unknown: 1
-  Bulgaria: 1
+  Unknown: 11
+  United States: 8
+  Germany: 7
+  Netherlands: 5
+  🌐 Anycast: 5
+  France: 4
+  Poland: 4
 
 Топ SNI:
-  passport.yandex.ru: 1
-  github.com: 1
-  ru06.importekb.ru: 1
+  45.146.164.245: 20
+  82.202.129.184: 16
+  us.google.com: 2
+  autobalancer.google.com: 2
   entry20.hagrid-connected.com: 1
-  onf.ru: 1
-  ligastavok.ru: 1
-  rivernova.top: 1
+  gazzz.rottshieldsons.pics: 1
+  fi.plenka-archive.com: 1
+  static.dotameridian.com: 1
 
 Топ портов:
+  19461: 2
   443: 2
-  10451: 1
-  8443: 1
-  10454: 1
-  10488: 1
-  54183: 1
+  19460: 2
+  19452: 2
+  2083: 2
+  2053: 2
+  19458: 2
+  19471: 2
+  19462: 2
+  19468: 2
 
 Топ схем:
-  vless: 6
-  hysteria2: 1
+  vless: 44
 
 Топ transport:
-  tcp: 7
+  xhttp: 20
+  tcp: 18
+  grpc: 6
 
 Топ security:
-  reality: 5
-  tls: 1
-  none: 1
+  reality: 41
+  tls: 3
 
 ────────────────────────────────────────────────────────────────────
 📊 white_vless
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 6
-Уникальных строк: 6
-Уникальных host:port: 6
-Уникальных backend: 6
-Anycast: 3
-Unknown country: 1
+Всего конфигов: 44
+Уникальных строк: 44
+Уникальных host:port: 44
+Уникальных backend: 28
+Anycast: 5
+Unknown country: 11
 
 Топ стран:
-  🌐 Anycast: 3
-  United States: 1
-  Unknown: 1
-  Bulgaria: 1
+  Unknown: 11
+  United States: 8
+  Germany: 7
+  Netherlands: 5
+  🌐 Anycast: 5
+  Poland: 4
+  France: 4
 
 Топ SNI:
-  ru06.importekb.ru: 1
-  passport.yandex.ru: 1
-  ligastavok.ru: 1
+  45.146.164.245: 20
+  82.202.129.184: 16
+  us.google.com: 2
+  autobalancer.google.com: 2
+  fi.plenka-archive.com: 1
   entry20.hagrid-connected.com: 1
-  onf.ru: 1
-  rivernova.top: 1
+  static.dotameridian.com: 1
+  gazzz.rottshieldsons.pics: 1
 
 Топ портов:
+  19468: 2
+  19470: 2
+  19457: 2
+  19461: 2
   443: 2
-  10451: 1
-  10488: 1
-  10454: 1
-  54183: 1
+  19459: 2
+  19455: 2
+  2083: 2
+  19460: 2
+  2053: 2
 
 Топ схем:
-  vless: 5
-  hysteria2: 1
+  vless: 44
 
 Топ transport:
-  tcp: 6
+  xhttp: 20
+  tcp: 18
+  grpc: 6
 
 Топ security:
-  reality: 4
-  tls: 1
-  none: 1
+  reality: 41
+  tls: 3
 
 ────────────────────────────────────────────────────────────────────
 📊 black_all
 ────────────────────────────────────────────────────────────────────
 Всего конфигов: 140
 Уникальных строк: 140
-Уникальных host:port: 125
-Уникальных backend: 120
-Anycast: 33
-Unknown country: 41
+Уникальных host:port: 84
+Уникальных backend: 123
+Anycast: 21
+Unknown country: 81
 
 Топ стран:
-  Unknown: 41
-  🌐 Anycast: 33
-  United States: 27
-  Germany: 10
+  Unknown: 81
+  🌐 Anycast: 21
   Poland: 9
-  Finland: 7
-  Lithuania: 4
-  Estonia: 4
-  Netherlands: 2
+  Germany: 7
+  United States: 6
+  Estonia: 5
+  Japan: 3
   Israel: 2
+  Lithuania: 2
+  Netherlands: 1
 
 Топ SNI:
   uk.safebridge.ir: 4
-  dh4vwwgmsx80v.cloudfront.net: 4
   jp3.yohototo.top: 4
-  proxy.csctvawtfagent.com: 3
-  ws.holograms.media: 3
-  3ac64dg.msk5.hopnode.icu: 2
-  aio.eth0.dpdns.org: 2
+  ws.holograms.media: 4
+  abibas.nl.eu.org: 3
+  smallyak.com: 3
+  web-k3f9x2.pages.dev: 2
+  cli3211.ch2-dlw31.wcloud.su: 2
+  52ca57t.fi25.corvelin.icu: 2
   site.check-looks.space: 2
   freenettunneling.sahanwickraramasinghe.tech: 2
-  parsa-panel-u48we.wotic15356.workers.dev: 2
 
 Топ портов:
-  443: 106
-  8443: 9
+  443: 67
+  8443: 7
   2083: 3
-  4075: 2
-  7443: 1
-  25014: 1
-  25012: 1
+  2053: 3
+  61374: 2
   2096: 1
-  25003: 1
+  20230: 1
 
 Топ схем:
-  vless: 119
-  vmess: 15
-  trojan: 5
-  hysteria2: 1
+  vless: 83
+  vmess: 56
+  trojan: 1
 
 Топ transport:
-  tcp: 51
-  ws: 41
-  grpc: 24
-  xhttp: 23
+  tcp: 79
+  ws: 29
+  xhttp: 19
+  grpc: 12
   raw: 1
 
 Топ security:
-  reality: 74
-  tls: 50
-  none: 16
+  none: 56
+  reality: 50
+  tls: 34
 
 ────────────────────────────────────────────────────────────────────
 📊 pool
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 147
-Уникальных строк: 147
-Уникальных host:port: 132
-Уникальных backend: 127
-Anycast: 36
-Unknown country: 42
+Всего конфигов: 150
+Уникальных строк: 150
+Уникальных host:port: 103
+Уникальных backend: 124
+Anycast: 18
+Unknown country: 74
 
 Топ стран:
-  Unknown: 42
-  🌐 Anycast: 36
-  United States: 28
-  Germany: 10
-  Poland: 9
-  Finland: 7
-  Lithuania: 4
-  Estonia: 4
-  Israel: 2
-  Netherlands: 2
+  Unknown: 74
+  🌐 Anycast: 18
+  Germany: 12
+  Poland: 12
+  United States: 12
+  Netherlands: 5
+  Estonia: 5
+  France: 4
+  Japan: 3
+  Lithuania: 2
 
 Топ SNI:
-  uk.safebridge.ir: 4
-  jp3.yohototo.top: 4
-  dh4vwwgmsx80v.cloudfront.net: 4
-  proxy.csctvawtfagent.com: 3
+  45.146.164.245: 19
+  82.202.129.184: 16
   ws.holograms.media: 3
-  aio.eth0.dpdns.org: 2
-  cli3211.ch2-dlw31.wcloud.su: 2
-  4cbbbbt.nl28.hopnode.icu: 2
-  parsa-panel-u48we.wotic15356.workers.dev: 2
-  freenettunneling.sahanwickraramasinghe.tech: 2
+  uk.safebridge.ir: 3
+  autobalancer.google.com: 2
+  us.google.com: 2
+  entry20.hagrid-connected.com: 2
+  52ca57t.fi25.corvelin.icu: 2
+  abibas.nl.eu.org: 2
+  jp3.yohototo.top: 2
 
 Топ портов:
-  443: 108
-  8443: 10
-  2083: 3
-  4075: 2
-  10488: 1
-  10451: 1
-  54183: 1
-  10454: 1
-  2096: 1
-  25012: 1
+  443: 50
+  8443: 5
+  2053: 4
+  2083: 4
+  19456: 2
+  19462: 2
+  19458: 2
+  19461: 2
+  19468: 2
+  19471: 2
 
 Топ схем:
-  vless: 125
-  vmess: 15
-  trojan: 5
-  hysteria2: 2
+  vless: 103
+  vmess: 46
+  trojan: 1
 
 Топ transport:
-  tcp: 58
-  ws: 41
-  grpc: 24
-  xhttp: 23
+  tcp: 81
+  xhttp: 33
+  ws: 19
+  grpc: 16
   raw: 1
 
 Топ security:
-  reality: 79
-  tls: 51
-  none: 17
+  reality: 77
+  none: 46
+  tls: 27
 
 ────────────────────────────────────────────────────────────────────
 📊 mixed
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 58
-Уникальных строк: 58
-Уникальных host:port: 58
-Уникальных backend: 54
-Anycast: 15
-Unknown country: 13
+Всего конфигов: 60
+Уникальных строк: 60
+Уникальных host:port: 60
+Уникальных backend: 49
+Anycast: 8
+Unknown country: 16
 
 Топ стран:
-  🌐 Anycast: 15
-  United States: 13
-  Unknown: 13
-  Germany: 5
-  Poland: 3
-  Estonia: 3
-  Lithuania: 2
-  Finland: 2
-  Russia: 1
-  Israel: 1
+  Unknown: 16
+  United States: 9
+  🌐 Anycast: 8
+  Germany: 6
+  Netherlands: 5
+  Poland: 5
+  France: 4
+  Estonia: 4
+  Japan: 2
+  Lithuania: 1
 
 Топ SNI:
-  jp3.yohototo.top: 2
-  dh4vwwgmsx80v.cloudfront.net: 2
-  parsa-panel-u48we.wotic15356.workers.dev: 2
-  ws.holograms.media: 2
-  ru06.importekb.ru: 1
-  ligastavok.ru: 1
-  github.com: 1
-  passport.yandex.ru: 1
-  onf.ru: 1
-  entry20.hagrid-connected.com: 1
+  45.146.164.245: 16
+  82.202.129.184: 16
+  us.google.com: 2
+  static.dotameridian.com: 1
+  gazzz.rottshieldsons.pics: 1
+  fi.plenka-archive.com: 1
+  autobalancer.google.com: 1
+  85ce30g.fi25.corvelin.icu: 1
+  a5f590g.nl15.fenwould.pics: 1
+  ws.holograms.media: 1
 
 Топ портов:
-  443: 46
-  8443: 4
-  2083: 2
-  10488: 1
-  10451: 1
-  10454: 1
-  25003: 1
-  7443: 1
-  25014: 1
+  443: 21
+  19458: 2
+  19459: 2
+  19452: 2
+  19466: 2
+  19461: 2
+  19451: 2
+  19456: 2
+  19468: 2
+  19457: 2
 
 Топ схем:
-  vless: 58
+  vless: 60
 
 Топ transport:
-  tcp: 22
-  ws: 14
-  grpc: 12
-  xhttp: 10
+  tcp: 24
+  xhttp: 22
+  grpc: 9
+  ws: 5
 
 Топ security:
-  reality: 39
-  tls: 19
+  reality: 49
+  tls: 11
 
 ────────────────────────────────────────────────────────────────────
 📊 lte
@@ -442,117 +469,125 @@ Unknown country: 13
 Всего конфигов: 25
 Уникальных строк: 25
 Уникальных host:port: 25
-Уникальных backend: 21
-Anycast: 16
+Уникальных backend: 19
+Anycast: 11
 Unknown country: 0
 
 Топ стран:
-  🌐 Anycast: 16
-  United States: 4
-  Germany: 2
-  Poland: 1
-  Lithuania: 1
+  🌐 Anycast: 11
+  Germany: 4
+  Japan: 3
+  United States: 3
+  Poland: 2
+  Israel: 1
   Estonia: 1
 
 Топ SNI:
-  uk.safebridge.ir: 2
-  site.check-looks.space: 2
+  web-k3f9x2.pages.dev: 2
   jp3.yohototo.top: 2
-  dh4vwwgmsx80v.cloudfront.net: 2
-  proxy.csctvawtfagent.com: 1
-  19636dx.pl6.hopnode.icu: 1
-  gta6dlc.online: 1
-  gta6chats.live: 1
-  worker3.wimat94374.workers.dev: 1
-  turbo-sky-260.boomshakalalalallalalalalala.workers.dev: 1
+  uk.safebridge.ir: 2
+  ws.holograms.media: 2
+  smallyak.com: 2
+  site.check-looks.space: 2
+  82.202.129.184: 2
+  494bbfx.de38.lindqvist.icu: 1
+  cc74a7x.pl14.hopnode.icu: 1
+  austria3.tofreedom.ru: 1
 
 Топ портов:
-  443: 18
+  443: 14
   8443: 4
-  2083: 3
+  2053: 2
+  2083: 2
+  2096: 1
+  19460: 1
+  19453: 1
 
 Топ схем:
   vless: 25
 
 Топ transport:
-  ws: 18
-  xhttp: 7
+  ws: 14
+  xhttp: 10
+  grpc: 1
 
 Топ security:
-  tls: 19
-  reality: 6
+  tls: 17
+  reality: 8
 
 ====================================================================
 🌍 GLOBAL SUMMARY
 ====================================================================
-Всего конфигов: 383
-Уникальных строк: 147
-Уникальных host:port: 132
-Уникальных backend: 127
-Anycast: 106
-Unknown country: 98
+Всего конфигов: 463
+Уникальных строк: 187
+Уникальных host:port: 127
+Уникальных backend: 150
+Anycast: 68
+Unknown country: 193
 
 Топ стран:
-  🌐 Anycast: 106
-  Unknown: 98
-  United States: 74
-  Germany: 27
-  Poland: 22
-  Finland: 16
-  Estonia: 12
-  Lithuania: 11
-  Israel: 5
-  Netherlands: 4
-  Russia: 3
-  Bulgaria: 3
-  Switzerland: 2
+  Unknown: 193
+  🌐 Anycast: 68
+  United States: 46
+  Germany: 43
+  Poland: 36
+  Netherlands: 21
+  France: 16
+  Estonia: 15
+  Japan: 11
+  Lithuania: 5
+  Israel: 4
+  Kazakhstan: 2
+  Finland: 2
+  Switzerland: 1
 
 Топ SNI:
-  dh4vwwgmsx80v.cloudfront.net: 12
-  jp3.yohototo.top: 12
-  uk.safebridge.ir: 11
-  ws.holograms.media: 9
-  proxy.csctvawtfagent.com: 7
-  site.check-looks.space: 7
-  parsa-panel-u48we.wotic15356.workers.dev: 6
-  aio.eth0.dpdns.org: 5
-  freenettunneling.sahanwickraramasinghe.tech: 5
-  passport.yandex.ru: 4
-  ru06.importekb.ru: 4
-  entry20.hagrid-connected.com: 4
-  onf.ru: 4
-  ligastavok.ru: 4
-  3ac64dg.msk5.hopnode.icu: 4
+  45.146.164.245: 75
+  82.202.129.184: 66
+  ws.holograms.media: 10
+  uk.safebridge.ir: 9
+  jp3.yohototo.top: 9
+  us.google.com: 8
+  autobalancer.google.com: 7
+  web-k3f9x2.pages.dev: 7
+  smallyak.com: 7
+  entry20.hagrid-connected.com: 6
+  site.check-looks.space: 6
+  abibas.nl.eu.org: 6
+  cli3211.ch2-dlw31.wcloud.su: 5
+  52ca57t.fi25.corvelin.icu: 5
+  gazzz.rottshieldsons.pics: 4
 
 Топ портов:
-  443: 282
-  8443: 28
-  2083: 11
-  10451: 4
-  10454: 4
-  10488: 4
-  4075: 4
-  54183: 3
-  7443: 3
-  25014: 3
-  25003: 3
-  25012: 2
-  2096: 2
+  443: 156
+  8443: 18
+  2083: 15
+  2053: 15
+  19460: 9
+  19461: 8
+  19452: 8
+  19458: 8
+  19471: 8
+  19462: 8
+  19468: 8
+  19457: 8
+  19459: 8
+  19466: 8
+  19456: 8
 
 Топ схем:
-  vless: 338
-  vmess: 30
-  trojan: 10
-  hysteria2: 5
+  vless: 359
+  vmess: 102
+  trojan: 2
 
 Топ transport:
-  tcp: 144
-  ws: 114
-  xhttp: 63
-  grpc: 60
+  tcp: 220
+  xhttp: 124
+  ws: 67
+  grpc: 50
   raw: 2
 
 Топ security:
-  reality: 207
-  tls: 141
-  none: 35
+  reality: 266
+  none: 102
+  tls: 95
