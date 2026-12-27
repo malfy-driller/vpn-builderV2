@@ -1,10 +1,17 @@
-#profile-title: White CIDR | 4 configs
+#profile-title: White CIDR | 11 configs
 #profile-update-interval: 1
-# Date: 2026-12-27 11:00:37 MSK
-# Count: 4
+# Date: 2026-12-27 18:27:07 MSK
+# Count: 11
 # internal white CIDR source group
 # Внутренняя группа для сборки публичных подписок.
-vless://adb7d51a-d23f-4ba4-8cd0-a080fc18ae47@sub-edge-02-1g.whitenw.net:20001?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api-maps.yandex.ru&pbk=Nm9CbPW-VXmcLPmEK3rUPTj3NDZI-P6IjBJX48ttlC8&sid=1e3628c4005d9149&fp=android#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
-vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D%20VK
-vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@83.166.233.89:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D%20VK
-hysteria2://710340b9-426a-4451-9255-2cc55b061a51@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+vless://cc762291-9400-426b-893d-c946555e8686@77.91.73.95:2052?security=reality&sni=yandex.ru&pbk=Pb0_xBwmabYtYyVWPCd8ENskuoSbEwtLJb5zn8IgLFE&sid=43b5e04a6685f2de&type=grpc&serviceName=api.v2.Channel&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5BSNI-RU%5D%20yandex.ru
+vless://751e6033-f34a-4bb5-9319-ec74896fdceb@pl.u1.1tut1.click:443?encryption=none&type=grpc&security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&spx=%2F&serviceName=vless-grpc-reality&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://1cdf0464-f4f9-44a0-84b9-4e5056b0b678@87.228.101.220:443?flow=xtls-rprx-vision&security=reality&sni=import.xatabvpn.cc&pbk=qdUtc-bvm_kzvevBytBo8nPNkMAatcO1gSWtfBpjzA8&sid=bd5cec89a891f40d&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://751e6033-f34a-4bb5-9319-ec74896fdceb@45.8.144.46:443?security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://751e6033-f34a-4bb5-9319-ec74896fdceb@ss.u1.1tut1.click:443?encryption=none&type=grpc&security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&serviceName=vless-grpc-reality&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://751e6033-f34a-4bb5-9319-ec74896fdceb@ns.u1.1tut1.click:443?encryption=none&type=grpc&security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&serviceName=vless-grpc-reality&fp=firefox#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://516fd73e-29b4-515f-8519-bf07711ffd3c@213.171.25.41:443?flow=xtls-rprx-vision&security=reality&sni=clr.mediagenering.online&pbk=-pCiiUtqBhNYnwH3Kj4TeybTiXJAMSAsUB_lV_3o3SU&sid=2ef05ac5&fp=android#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B0%F0%9F%87%BF%20%7C%20%5B%2ACIDR%5D
+vless://7e3c52a1-2efa-47a9-bedd-0163e0048d01@168.113.254.11:443?security=reality&sni=tt95az.system-health-check.com&pbk=pLhufFbF6CaJohhklcXK4OtblIqyCfiTGyFBhtqzuC4&sid=9a170dae&type=grpc&serviceName=grpc&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%B9%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5B%2ACIDR%5D
+vless://b74fc3a6-9e0d-498d-8dec-410f9490af6b@176.108.252.79:443?flow=xtls-rprx-vision&security=reality&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=android#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://f2ce33e5-7be5-4805-9120-144c60fe5f64@d25a96g.msk1.safetunn.shop:443?encryption=none&type=grpc&security=reality&sni=d25a96g.msk1.safetunn.shop&pbk=Fl62wnR1_qvDseDNr1rCWd-niC7deSm1Jv_FXE9OnQI&sid=890a27b8ffcdb47b&spx=%2F&serviceName=d69d255e3d5d&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+hysteria2://38235e4f-28cd-40c3-9732-1c39c6fc51f9@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
