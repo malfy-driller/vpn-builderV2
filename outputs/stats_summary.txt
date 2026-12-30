@@ -1,5 +1,5 @@
 VPN Builder stats summary
-Generated at: 2026-12-30 23:44:37 MSK
+Generated at: 2026-12-31 01:57:37 MSK
 
 ====================================================================
 RAW GROUPS
@@ -8,124 +8,143 @@ RAW GROUPS
 ────────────────────────────────────────────────────────────────────
 📊 RAW white_cidr
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 17
-Уникальных строк: 16
-Уникальных host:port: 4
-Уникальных backend: 4
-Anycast: 2
-Unknown country: 15
+Всего конфигов: 55
+Уникальных строк: 50
+Уникальных host:port: 8
+Уникальных backend: 5
+Anycast: 40
+Unknown country: 0
 
 Топ стран:
-  Unknown: 15
-  🌐 Anycast: 2
+  🌐 Anycast: 40
+  Netherlands: 10
+  Germany: 5
 
 Топ SNI:
-  31.177.111.141: 5
-  dl.google.com: 5
-  xcterm.com: 5
-  95.163.211.245: 2
+  s13.24buratino.ru: 20
+  s2.24buratino.ru: 15
+  smotrim.ru: 10
+  cascade-va304.axolab.org: 5
+  s3.24buratino.ru: 5
 
 Топ портов:
-  443: 10
-  9881: 5
-  80: 2
+  459: 15
+  455: 15
+  9443: 10
+  453: 10
+  8111: 5
 
 Топ схем:
-  vless: 17
+  vless: 55
 
 Топ transport:
-  grpc: 10
-  ws: 7
+  grpc: 40
+  raw: 10
+  ws: 5
 
 Топ security:
-  tls: 10
-  reality: 5
-  none: 2
+  tls: 45
+  reality: 10
 
 ────────────────────────────────────────────────────────────────────
 📊 RAW white_vless
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 16
-Уникальных строк: 16
-Уникальных host:port: 4
-Уникальных backend: 4
-Anycast: 1
-Unknown country: 15
+Всего конфигов: 50
+Уникальных строк: 50
+Уникальных host:port: 8
+Уникальных backend: 5
+Anycast: 35
+Unknown country: 0
 
 Топ стран:
-  Unknown: 15
-  🌐 Anycast: 1
+  🌐 Anycast: 35
+  Netherlands: 10
+  Germany: 5
 
 Топ SNI:
-  31.177.111.141: 5
-  dl.google.com: 5
-  xcterm.com: 5
-  95.163.211.245: 1
+  s13.24buratino.ru: 20
+  s2.24buratino.ru: 15
+  cascade-va304.axolab.org: 5
+  s3.24buratino.ru: 5
+  smotrim.ru: 5
 
 Топ портов:
-  443: 10
-  9881: 5
-  80: 1
+  459: 15
+  455: 15
+  453: 10
+  8111: 5
+  9443: 5
 
 Топ схем:
-  vless: 16
+  vless: 50
 
 Топ transport:
-  grpc: 10
-  ws: 6
+  grpc: 40
+  ws: 5
+  raw: 5
 
 Топ security:
-  tls: 10
+  tls: 45
   reality: 5
-  none: 1
 
 ────────────────────────────────────────────────────────────────────
 📊 RAW black_all
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 417
-Уникальных строк: 306
-Уникальных host:port: 37
-Уникальных backend: 151
-Anycast: 170
-Unknown country: 229
+Всего конфигов: 408
+Уникальных строк: 298
+Уникальных host:port: 52
+Уникальных backend: 175
+Anycast: 146
+Unknown country: 236
 
 Топ стран:
-  Unknown: 229
-  🌐 Anycast: 170
-  Japan: 9
-  Germany: 5
-  Poland: 4
+  Unknown: 236
+  🌐 Anycast: 146
+  Germany: 10
+  Poland: 6
+  Japan: 3
+  Switzerland: 3
+  Netherlands: 2
+  United States: 2
 
 Топ SNI:
-  jp3.yohototo.top: 100
+  jp3.yohototo.top: 59
   site.check-looks.space: 23
-  cf.meiqiu816.top: 20
-  wet.edgesim.site: 19
-  abibas.nl.eu.org: 12
-  orc.a56.me: 7
-  eyj2ijoimiisinbzijoi8j+huvcfh7ggvw5pdgvkifn0yxrlcywgq2hpy2fnbyb8ipcfjjagfcbbqkxdiiwiywrkijoimta0lje3ljezni4xotgilcjwb3j0ijoindqziiwiawqioiiwy2y2zdk3mc0zzjfkltrhywutytk4os05mme4zjc2ywuzzgiilcjhawqioiiwiiwic2n5ijoiyxv0byisim5ldci6indziiwidhlwzsi6im5vbmuilcj0bhmioij0bhmilcjzbmkioij2bwvzcy5sync2njyuzhbkbnmub3jniiwicgf0aci6ii93cyisimhvc3qioij2bwvzcy5sync2njyuzhbkbnmub3jniiwiywxwbii6iiisimzwijoiin0: 6
-  eyj2ijoimiisinbzijoi8j+huvcfh7ggvw5pdgvkifn0yxrlcywgq2hpy2fnbyb8ipcfjjagfcbbqkxdiiwiywrkijoimtcyljy2ljaumsisinbvcnqioii0ndmilcjpzci6ijbjzjzkotcwltnmmwqtngfhzs1hotg5ltkyythmnzzhztnkyiisimfpzci6ijailcjzy3kioijhdxrviiwibmv0ijoid3milcj0exblijoibm9uzsisinrscyi6inrscyisinnuasi6inztzxnzlmxidzy2ni5kcgrucy5vcmcilcjwyxroijoil3dziiwiag9zdci6inztzxnzlmxidzy2ni5kcgrucy5vcmcilcjhbhbuijoiiiwiznaioiiifq: 6
-  eyjhzgqioijjzi44nzc3nzeuehl6iiwiywlkijoimcisimhvc3qioij2bwvzcy5sync2njyuzhbkbnmub3jniiwiawqioiiwy2y2zdk3mc0zzjfkltrhywutytk4os05mme4zjc2ywuzzgiilcjuzxqioij3cyisinbhdggioiivd3milcjwb3j0ijoindqziiwichmioilwn4e68j+hucbvbml0zwqgu3rhdgvzlcbdagljywdvihwg8j+mkcb8iftctf0ilcjzy3kioijhdxrviiwic25pijoiiiwidgxzijoidgxziiwidhlwzsi6im5vbmuilcj2ijoimiisimfscg4ioiiilcjmcci6iij9: 6
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 4
+  cf.meiqiu816.top: 23
+  wet.edgesim.site: 20
+  abibas.nl.eu.org: 18
+  orc.a56.me: 9
+  lay-prairie-corporation-lines.trycloudflare.com: 6
+  Ovhgermany.faZeleXtremEisreaL.coM: 6
+  plcdn-a1.msemse.ru: 6
+  specialforces.asia: 5
 
 Топ портов:
-  443: 159
-  2083: 43
-  2096: 2
-  25811: 1
+  443: 134
+  2083: 52
+  2096: 5
+  16435: 2
+  43439: 1
+  20230: 1
+  8443: 1
+  9444: 1
 
 Топ схем:
-  vmess: 212
-  vless: 205
+  vmess: 211
+  vless: 190
+  trojan: 4
+  hysteria2: 3
 
 Топ transport:
-  tcp: 218
-  ws: 199
+  tcp: 225
+  ws: 181
+  grpc: 1
+  xhttp: 1
 
 Топ security:
-  none: 213
-  tls: 200
-  reality: 4
+  none: 214
+  tls: 183
+  reality: 11
 
 ====================================================================
 FINAL GROUPS
@@ -134,75 +153,83 @@ FINAL GROUPS
 ────────────────────────────────────────────────────────────────────
 📊 white_cidr
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 4
-Уникальных строк: 4
-Уникальных host:port: 4
-Уникальных backend: 4
-Anycast: 1
-Unknown country: 3
+Всего конфигов: 8
+Уникальных строк: 8
+Уникальных host:port: 8
+Уникальных backend: 5
+Anycast: 5
+Unknown country: 0
 
 Топ стран:
-  Unknown: 3
-  🌐 Anycast: 1
+  🌐 Anycast: 5
+  Netherlands: 2
+  Germany: 1
 
 Топ SNI:
-  xcterm.com: 1
-  95.163.211.245: 1
-  dl.google.com: 1
-  31.177.111.141: 1
+  s13.24buratino.ru: 3
+  s2.24buratino.ru: 2
+  s3.24buratino.ru: 1
+  cascade-va304.axolab.org: 1
+  smotrim.ru: 1
 
 Топ портов:
-  443: 2
-  80: 1
-  9881: 1
+  459: 2
+  453: 2
+  455: 2
+  8111: 1
+  9443: 1
 
 Топ схем:
-  vless: 4
+  vless: 8
 
 Топ transport:
-  grpc: 2
-  ws: 2
+  grpc: 6
+  ws: 1
+  raw: 1
 
 Топ security:
-  tls: 2
-  none: 1
+  tls: 7
   reality: 1
 
 ────────────────────────────────────────────────────────────────────
 📊 white_vless
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 4
-Уникальных строк: 4
-Уникальных host:port: 4
-Уникальных backend: 4
-Anycast: 1
-Unknown country: 3
+Всего конфигов: 8
+Уникальных строк: 8
+Уникальных host:port: 8
+Уникальных backend: 5
+Anycast: 5
+Unknown country: 0
 
 Топ стран:
-  Unknown: 3
-  🌐 Anycast: 1
+  🌐 Anycast: 5
+  Netherlands: 2
+  Germany: 1
 
 Топ SNI:
-  xcterm.com: 1
-  95.163.211.245: 1
-  31.177.111.141: 1
-  dl.google.com: 1
+  s13.24buratino.ru: 3
+  s2.24buratino.ru: 2
+  cascade-va304.axolab.org: 1
+  smotrim.ru: 1
+  s3.24buratino.ru: 1
 
 Топ портов:
-  443: 2
-  80: 1
-  9881: 1
+  459: 2
+  453: 2
+  455: 2
+  8111: 1
+  9443: 1
 
 Топ схем:
-  vless: 4
+  vless: 8
 
 Топ transport:
-  grpc: 2
-  ws: 2
+  grpc: 6
+  ws: 1
+  raw: 1
 
 Топ security:
-  tls: 2
-  none: 1
+  tls: 7
   reality: 1
 
 ────────────────────────────────────────────────────────────────────
@@ -210,246 +237,295 @@ Unknown country: 3
 ────────────────────────────────────────────────────────────────────
 Всего конфигов: 140
 Уникальных строк: 140
-Уникальных host:port: 25
-Уникальных backend: 130
-Anycast: 15
-Unknown country: 119
+Уникальных host:port: 39
+Уникальных backend: 124
+Anycast: 20
+Unknown country: 108
 
 Топ стран:
-  Unknown: 119
-  🌐 Anycast: 15
-  Japan: 4
-  Germany: 1
+  Unknown: 108
+  🌐 Anycast: 20
+  Germany: 3
+  Switzerland: 3
+  Japan: 2
+  United States: 2
+  Netherlands: 1
   Poland: 1
 
 Топ SNI:
   jp3.yohototo.top: 4
   wet.edgesim.site: 4
   cf.meiqiu816.top: 3
+  specialforces.asia: 3
+  lay-prairie-corporation-lines.trycloudflare.com: 3
+  Ovhgermany.faZeleXtremEisreaL.coM: 3
+  abibas.nl.eu.org: 2
   site.check-looks.space: 2
-  specialforces.asia: 2
+  www.ubuntu.com: 1
   lunex.zonexbest.xyz: 1
-  plcdn-a1.msemse.ru: 1
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 1
-  abibas.nl.eu.org: 1
-  tjc.ensf.top: 1
 
 Топ портов:
-  443: 17
-  2083: 5
-  2096: 2
-  25811: 1
+  443: 23
+  2083: 8
+  2096: 3
+  20230: 1
+  9444: 1
+  43439: 1
+  8443: 1
+  16435: 1
 
 Топ схем:
-  vmess: 115
-  vless: 25
+  vmess: 101
+  vless: 33
+  trojan: 4
+  hysteria2: 2
 
 Топ transport:
-  tcp: 117
-  ws: 23
+  tcp: 108
+  ws: 30
+  grpc: 1
+  xhttp: 1
 
 Топ security:
-  none: 116
-  tls: 23
-  reality: 1
+  none: 103
+  tls: 32
+  reality: 5
 
 ────────────────────────────────────────────────────────────────────
 📊 pool
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 144
-Уникальных строк: 144
-Уникальных host:port: 29
-Уникальных backend: 134
-Anycast: 16
-Unknown country: 122
+Всего конфигов: 146
+Уникальных строк: 146
+Уникальных host:port: 45
+Уникальных backend: 129
+Anycast: 24
+Unknown country: 108
 
 Топ стран:
-  Unknown: 122
-  🌐 Anycast: 16
-  Japan: 4
-  Germany: 1
+  Unknown: 108
+  🌐 Anycast: 24
+  Germany: 4
+  Switzerland: 3
+  Netherlands: 2
+  Japan: 2
+  United States: 2
   Poland: 1
 
 Топ SNI:
   wet.edgesim.site: 4
-  jp3.yohototo.top: 4
   cf.meiqiu816.top: 3
-  specialforces.asia: 2
+  specialforces.asia: 3
+  lay-prairie-corporation-lines.trycloudflare.com: 3
+  jp3.yohototo.top: 3
+  Ovhgermany.faZeleXtremEisreaL.coM: 3
+  s13.24buratino.ru: 2
+  s2.24buratino.ru: 2
+  abibas.nl.eu.org: 2
   site.check-looks.space: 2
-  dl.google.com: 1
-  xcterm.com: 1
-  95.163.211.245: 1
-  31.177.111.141: 1
-  eyj2ijoimiisinbzijoi8j+huvcfh7ggvw5pdgvkifn0yxrlcywgq2hpy2fnbyb8ipcfjjagfcbbqkxdiiwiywrkijoimtcyljy3lje1mi4xodmilcjwb3j0ijoindqziiwiawqioiiwy2y2zdk3mc0zzjfkltrhywutytk4os05mme4zjc2ywuzzgiilcjhawqioiiwiiwibmv0ijoid3milcj0exblijoibm9uzsisinrscyi6inrscyisinnuasi6inztzxnzlmxidzy2ni5kcgrucy5vcmcilcjwyxroijoil3dziiwiag9zdci6iiisinnjesi6imf1dg8ilcjhbhbuijoiiiwiznaioiiifq==: 1
 
 Топ портов:
-  443: 19
-  2083: 5
-  2096: 2
-  9881: 1
-  80: 1
-  25811: 1
+  443: 22
+  2083: 8
+  2096: 3
+  453: 2
+  455: 2
+  9443: 1
+  459: 1
+  8111: 1
+  20230: 1
+  9444: 1
 
 Топ схем:
-  vmess: 115
-  vless: 29
+  vmess: 101
+  vless: 39
+  trojan: 4
+  hysteria2: 2
 
 Топ transport:
-  tcp: 117
-  ws: 25
-  grpc: 2
+  tcp: 108
+  ws: 30
+  grpc: 6
+  raw: 1
+  xhttp: 1
 
 Топ security:
-  none: 117
-  tls: 25
-  reality: 2
+  none: 103
+  tls: 37
+  reality: 6
 
 ────────────────────────────────────────────────────────────────────
 📊 mixed
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 22
-Уникальных строк: 22
-Уникальных host:port: 22
-Уникальных backend: 17
-Anycast: 12
-Unknown country: 6
+Всего конфигов: 32
+Уникальных строк: 32
+Уникальных host:port: 32
+Уникальных backend: 22
+Anycast: 18
+Unknown country: 3
 
 Топ стран:
-  🌐 Anycast: 12
-  Unknown: 6
-  Japan: 2
-  Germany: 1
+  🌐 Anycast: 18
+  Germany: 4
+  Unknown: 3
+  Switzerland: 3
+  Netherlands: 2
   Poland: 1
+  Japan: 1
 
 Топ SNI:
-  cf.meiqiu816.top: 2
+  s2.24buratino.ru: 2
+  s13.24buratino.ru: 2
   site.check-looks.space: 2
-  jp3.yohototo.top: 2
+  lay-prairie-corporation-lines.trycloudflare.com: 2
   wet.edgesim.site: 2
   specialforces.asia: 2
-  dl.google.com: 1
-  xcterm.com: 1
-  31.177.111.141: 1
-  abibas.nl.eu.org: 1
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 1
+  jp3.yohototo.top: 2
+  Ovhgermany.faZeleXtremEisreaL.coM: 2
+  abibas.nl.eu.org: 2
+  cf.meiqiu816.top: 2
 
 Топ портов:
-  443: 15
-  2083: 4
+  443: 17
+  2083: 6
+  453: 2
+  455: 2
   2096: 2
-  9881: 1
+  8111: 1
+  459: 1
+  9443: 1
 
 Топ схем:
-  vless: 22
+  vless: 32
 
 Топ transport:
-  ws: 18
-  grpc: 2
-  tcp: 2
+  ws: 21
+  grpc: 6
+  tcp: 3
+  raw: 1
+  xhttp: 1
 
 Топ security:
-  tls: 20
-  reality: 2
+  tls: 26
+  reality: 6
 
 ────────────────────────────────────────────────────────────────────
 📊 lte
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 22
-Уникальных строк: 22
-Уникальных host:port: 22
-Уникальных backend: 17
-Anycast: 12
-Unknown country: 6
+Всего конфигов: 25
+Уникальных строк: 25
+Уникальных host:port: 25
+Уникальных backend: 18
+Anycast: 14
+Unknown country: 0
 
 Топ стран:
-  🌐 Anycast: 12
-  Unknown: 6
-  Japan: 2
-  Germany: 1
+  🌐 Anycast: 14
+  Germany: 3
+  Switzerland: 3
+  Netherlands: 2
+  Japan: 1
+  United States: 1
   Poland: 1
 
 Топ SNI:
   jp3.yohototo.top: 2
-  wet.edgesim.site: 2
-  cf.meiqiu816.top: 2
   specialforces.asia: 2
+  cf.meiqiu816.top: 2
+  Ovhgermany.faZeleXtremEisreaL.coM: 2
+  lay-prairie-corporation-lines.trycloudflare.com: 2
   site.check-looks.space: 2
+  wet.edgesim.site: 2
   lunex.zonexbest.xyz: 1
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 1
-  caretoshare.autologous.workers.dev: 1
-  orc.a56.me: 1
-  lay-prairie-corporation-lines.trycloudflare.com: 1
+  play.google.com: 1
+  6ec586x.ch2.brisbyne.shop: 1
 
 Топ портов:
   443: 15
-  2083: 4
+  2083: 6
   2096: 2
-  9881: 1
+  8111: 1
+  459: 1
 
 Топ схем:
-  vless: 22
+  vless: 24
+  trojan: 1
 
 Топ transport:
-  ws: 18
+  ws: 19
+  tcp: 3
   grpc: 2
-  tcp: 2
+  xhttp: 1
 
 Топ security:
   tls: 20
-  reality: 2
+  reality: 5
 
 ====================================================================
 🌍 GLOBAL SUMMARY
 ====================================================================
-Всего конфигов: 336
-Уникальных строк: 144
-Уникальных host:port: 29
-Уникальных backend: 134
-Anycast: 57
-Unknown country: 259
+Всего конфигов: 359
+Уникальных строк: 148
+Уникальных host:port: 47
+Уникальных backend: 129
+Anycast: 86
+Unknown country: 219
 
 Топ стран:
-  Unknown: 259
-  🌐 Anycast: 57
-  Japan: 12
-  Germany: 4
+  Unknown: 219
+  🌐 Anycast: 86
+  Germany: 16
+  Switzerland: 12
+  Netherlands: 11
+  Japan: 6
+  United States: 5
   Poland: 4
 
 Топ SNI:
-  jp3.yohototo.top: 12
   wet.edgesim.site: 12
+  jp3.yohototo.top: 11
+  s13.24buratino.ru: 10
   cf.meiqiu816.top: 10
+  specialforces.asia: 10
+  lay-prairie-corporation-lines.trycloudflare.com: 10
+  Ovhgermany.faZeleXtremEisreaL.coM: 10
+  s2.24buratino.ru: 8
   site.check-looks.space: 8
-  specialforces.asia: 8
-  xcterm.com: 5
-  dl.google.com: 5
-  31.177.111.141: 5
+  abibas.nl.eu.org: 6
+  s3.24buratino.ru: 5
+  cascade-va304.axolab.org: 5
+  smotrim.ru: 4
+  www.ubuntu.com: 4
   lunex.zonexbest.xyz: 4
-  plcdn-a1.msemse.ru: 4
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 4
-  abibas.nl.eu.org: 4
-  tjc.ensf.top: 4
-  lay-prairie-corporation-lines.trycloudflare.com: 4
-  caretoshare.autologous.workers.dev: 4
 
 Топ портов:
-  443: 70
-  2083: 18
-  2096: 8
-  9881: 5
-  80: 3
-  25811: 2
+  443: 77
+  2083: 28
+  2096: 10
+  453: 8
+  455: 8
+  459: 7
+  8111: 5
+  9443: 4
+  20230: 2
+  9444: 2
+  43439: 2
+  8443: 2
+  16435: 2
 
 Топ схем:
-  vmess: 230
-  vless: 106
+  vmess: 202
+  vless: 144
+  trojan: 9
+  hysteria2: 4
 
 Топ transport:
-  tcp: 238
-  ws: 88
-  grpc: 10
+  tcp: 222
+  ws: 102
+  grpc: 27
+  raw: 4
+  xhttp: 4
 
 Топ security:
-  none: 235
-  tls: 92
-  reality: 9
+  none: 206
+  tls: 129
+  reality: 24
