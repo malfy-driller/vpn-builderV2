@@ -1,5 +1,5 @@
 VPN Builder stats summary
-Generated at: 2027-01-02 01:19:54 MSK
+Generated at: 2027-01-02 05:44:34 MSK
 
 ====================================================================
 RAW GROUPS
@@ -8,114 +8,133 @@ RAW GROUPS
 ────────────────────────────────────────────────────────────────────
 📊 RAW white_cidr
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 7
-Уникальных строк: 7
-Уникальных host:port: 1
-Уникальных backend: 1
-Anycast: 0
+Всего конфигов: 29
+Уникальных строк: 17
+Уникальных host:port: 3
+Уникальных backend: 2
+Anycast: 24
 Unknown country: 0
 
 Топ стран:
-  Russia: 7
+  🌐 Anycast: 24
+  Finland: 5
 
 Топ SNI:
-  ru1.node.aleque.net: 7
+  smotrim.ru: 24
+  cdn.juk.su: 5
 
 Топ портов:
-  443: 7
+  9443: 24
+  80: 5
 
 Топ схем:
-  vless: 7
+  vless: 29
 
 Топ transport:
-  ws: 7
+  raw: 12
+  tcp: 12
+  grpc: 5
 
 Топ security:
-  tls: 7
+  reality: 24
+  tls: 5
 
 ────────────────────────────────────────────────────────────────────
 📊 RAW white_vless
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 0
-Уникальных строк: 0
-Уникальных host:port: 0
-Уникальных backend: 0
-Anycast: 0
+Всего конфигов: 17
+Уникальных строк: 17
+Уникальных host:port: 3
+Уникальных backend: 2
+Anycast: 12
 Unknown country: 0
 
 Топ стран:
+  🌐 Anycast: 12
+  Finland: 5
 
 Топ SNI:
+  smotrim.ru: 12
+  cdn.juk.su: 5
 
 Топ портов:
+  9443: 12
+  80: 5
 
 Топ схем:
+  vless: 17
 
 Топ transport:
+  raw: 6
+  tcp: 6
+  grpc: 5
 
 Топ security:
+  reality: 12
+  tls: 5
 
 ────────────────────────────────────────────────────────────────────
 📊 RAW black_all
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 557
-Уникальных строк: 442
-Уникальных host:port: 157
-Уникальных backend: 283
-Anycast: 211
-Unknown country: 321
+Всего конфигов: 4104
+Уникальных строк: 3954
+Уникальных host:port: 1329
+Уникальных backend: 604
+Anycast: 3720
+Unknown country: 357
 
 Топ стран:
-  Unknown: 321
-  🌐 Anycast: 211
+  🌐 Anycast: 3720
+  Unknown: 357
   Germany: 10
-  United States: 8
-  Japan: 3
-  France: 1
-  Poland: 1
+  United States: 7
+  Japan: 6
+  Bulgaria: 1
   Switzerland: 1
+  Netherlands: 1
   Finland: 1
 
 Топ SNI:
-  jp3.yohototo.top: 30
-  adheres-scruple.quick-cdn.net: 26
-  piracy-android.video-streams.org: 19
-  cf.meiqiu816.top: 16
-  abibas.nl.eu.org: 15
-  minimize-evenness.cdn-content.com: 15
-  site.check-looks.space: 14
-  freenettunneling.sahanwickraramasinghe.tech: 13
-  guessable-turnpikes.cdn-content.com: 12
-  d23br0fn2cyr09.cloudfront.net: 9
+  c7dabe95.proxy-978.pages.dev: 97
+  vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev: 86
+  dry-snow-82af.xncncnxnnsnz.workers.dev: 85
+  hhh-73a.pages.dev: 77
+  vp58.cc.cd: 71
+  mohammad38526.pages.dev: 70
+  powered-by-surena.configfarsi695fce27aa549.workers.dev: 69
+  musetest.pages.dev: 66
+  1-5l3.pages.dev: 64
+  edge.yzkvm.top: 62
 
 Топ портов:
-  443: 281
-  2083: 30
-  8443: 19
-  8444: 10
-  2096: 8
-  2053: 2
-  52784: 2
+  443: 2032
+  2083: 433
+  8443: 425
+  2053: 367
+  2096: 357
+  2087: 249
+  4433: 2
   1935: 2
-  4443: 1
-  25268: 1
+  8082: 1
+  2052: 1
 
 Топ схем:
-  vless: 253
-  vmess: 201
-  hysteria2: 102
-  trojan: 1
+  vless: 3636
+  vmess: 230
+  trojan: 151
+  hysteria2: 87
 
 Топ transport:
-  tcp: 311
-  ws: 220
-  xhttp: 17
-  httpupgrade: 9
+  ws: 3757
+  tcp: 326
+  xhttp: 11
+  httpupgrade: 6
+  grpc: 4
 
 Топ security:
-  none: 293
-  tls: 251
-  reality: 13
+  tls: 3791
+  none: 303
+  reality: 10
 
 ====================================================================
 FINAL GROUPS
@@ -124,230 +143,249 @@ FINAL GROUPS
 ────────────────────────────────────────────────────────────────────
 📊 white_cidr
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 1
-Уникальных строк: 1
-Уникальных host:port: 1
-Уникальных backend: 1
-Anycast: 0
+Всего конфигов: 3
+Уникальных строк: 3
+Уникальных host:port: 3
+Уникальных backend: 2
+Anycast: 2
 Unknown country: 0
 
 Топ стран:
-  Russia: 1
+  🌐 Anycast: 2
+  Finland: 1
 
 Топ SNI:
-  ru1.node.aleque.net: 1
+  smotrim.ru: 2
+  cdn.juk.su: 1
 
 Топ портов:
-  443: 1
+  9443: 2
+  80: 1
 
 Топ схем:
-  vless: 1
+  vless: 3
 
 Топ transport:
-  ws: 1
+  raw: 1
+  grpc: 1
+  tcp: 1
 
 Топ security:
+  reality: 2
   tls: 1
 
 ────────────────────────────────────────────────────────────────────
 📊 white_vless
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 0
-Уникальных строк: 0
-Уникальных host:port: 0
-Уникальных backend: 0
-Anycast: 0
+Всего конфигов: 3
+Уникальных строк: 3
+Уникальных host:port: 3
+Уникальных backend: 2
+Anycast: 2
 Unknown country: 0
 
 Топ стран:
+  🌐 Anycast: 2
+  Finland: 1
 
 Топ SNI:
+  smotrim.ru: 2
+  cdn.juk.su: 1
 
 Топ портов:
+  9443: 2
+  80: 1
 
 Топ схем:
+  vless: 3
 
 Топ transport:
+  tcp: 1
+  grpc: 1
+  raw: 1
 
 Топ security:
+  reality: 2
+  tls: 1
 
 ────────────────────────────────────────────────────────────────────
 📊 black_all
 ────────────────────────────────────────────────────────────────────
 Всего конфигов: 140
 Уникальных строк: 140
-Уникальных host:port: 62
-Уникальных backend: 124
-Anycast: 34
-Unknown country: 92
+Уникальных host:port: 140
+Уникальных backend: 134
+Anycast: 115
+Unknown country: 4
 
 Топ стран:
-  Unknown: 92
-  🌐 Anycast: 34
-  United States: 4
-  Germany: 3
-  Japan: 3
-  Poland: 1
+  🌐 Anycast: 115
+  Germany: 6
+  Japan: 6
+  United States: 5
+  Unknown: 4
+  Netherlands: 1
   Switzerland: 1
-  France: 1
+  Bulgaria: 1
   Finland: 1
 
 Топ SNI:
-  jp3.yohototo.top: 4
-  freenettunneling.sahanwickraramasinghe.tech: 4
-  cf.meiqiu816.top: 3
-  cdn.study.golangwikito.cfd: 2
-  www.bing.com: 2
-  barbered-mattocks.video-streams.org: 2
-  specialforces.asia: 2
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 2
-  abibas.nl.eu.org: 2
-  site.check-looks.space: 2
+  proxy.csctvawtfagent.com: 4
+  web-k3f9x2.pages.dev: 2
+  jp3.yohototo.top: 2
+  mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV: 2
+  sync.filecache.ru: 1
+  j8zyajexutxs.gdzliieyu01s.workers.dev: 1
+  x9f2.guiming.net: 1
+  luzj8qe5u6zs.sahmad90128.workers.dev: 1
+  azadnet-5vk.pages.dev: 1
+  cdn.study.golangwikito.cfd: 1
 
 Топ портов:
-  443: 39
-  8443: 7
-  2083: 5
-  2096: 4
-  8444: 3
-  4443: 1
-  52784: 1
-  2053: 1
+  443: 80
+  2083: 18
+  8443: 15
+  2096: 9
+  2053: 8
+  2087: 6
+  4433: 2
   25268: 1
+  8444: 1
 
 Топ схем:
-  vmess: 78
-  vless: 52
-  hysteria2: 9
-  trojan: 1
+  vless: 135
+  trojan: 3
+  hysteria2: 2
 
 Топ transport:
-  tcp: 93
-  ws: 40
+  ws: 126
+  tcp: 8
   xhttp: 6
-  httpupgrade: 1
 
 Топ security:
-  none: 81
-  tls: 50
-  reality: 9
+  tls: 130
+  reality: 8
+  none: 2
 
 ────────────────────────────────────────────────────────────────────
 📊 pool
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 140
-Уникальных строк: 140
-Уникальных host:port: 62
-Уникальных backend: 125
-Anycast: 33
-Unknown country: 92
+Всего конфигов: 142
+Уникальных строк: 142
+Уникальных host:port: 142
+Уникальных backend: 136
+Anycast: 117
+Unknown country: 4
 
 Топ стран:
-  Unknown: 92
-  🌐 Anycast: 33
+  🌐 Anycast: 117
+  Germany: 6
+  Japan: 6
+  Unknown: 4
   United States: 4
-  Germany: 3
-  Japan: 3
-  Russia: 1
-  France: 1
-  Poland: 1
-  Finland: 1
+  Finland: 2
+  Bulgaria: 1
+  Netherlands: 1
   Switzerland: 1
 
 Топ SNI:
-  freenettunneling.sahanwickraramasinghe.tech: 4
-  jp3.yohototo.top: 4
-  www.bing.com: 2
-  cf.meiqiu816.top: 2
-  site.check-looks.space: 2
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 2
-  abibas.nl.eu.org: 2
-  piracy-android.video-streams.org: 2
-  specialforces.asia: 2
-  barbered-mattocks.video-streams.org: 2
+  proxy.csctvawtfagent.com: 3
+  smotrim.ru: 2
+  jp3.yohototo.top: 2
+  mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV: 2
+  web-k3f9x2.pages.dev: 2
+  cdn.juk.su: 1
+  pilot4f8f.pages.dev: 1
+  alphefedo7865.pages.dev: 1
+  oooyo.bi8bo.cyou: 1
+  shshjsidi.pages.dev: 1
 
 Топ портов:
-  443: 40
-  8443: 7
-  2083: 4
-  2096: 4
-  8444: 3
-  2053: 1
-  25268: 1
-  52784: 1
-  4443: 1
+  443: 79
+  2083: 18
+  8443: 15
+  2096: 9
+  2053: 8
+  2087: 6
+  9443: 2
+  4433: 2
+  80: 1
+  8444: 1
 
 Топ схем:
-  vmess: 78
-  vless: 52
-  hysteria2: 9
-  trojan: 1
+  vless: 137
+  trojan: 3
+  hysteria2: 2
 
 Топ transport:
-  tcp: 93
-  ws: 40
-  xhttp: 6
-  httpupgrade: 1
+  ws: 126
+  tcp: 9
+  xhttp: 5
+  grpc: 1
+  raw: 1
 
 Топ security:
-  none: 81
-  tls: 50
-  reality: 9
+  tls: 130
+  reality: 10
+  none: 2
 
 ────────────────────────────────────────────────────────────────────
 📊 mixed
 ────────────────────────────────────────────────────────────────────
-Всего конфигов: 48
-Уникальных строк: 48
-Уникальных host:port: 48
-Уникальных backend: 38
-Anycast: 31
-Unknown country: 7
+Всего конфигов: 60
+Уникальных строк: 60
+Уникальных host:port: 60
+Уникальных backend: 59
+Anycast: 49
+Unknown country: 1
 
 Топ стран:
-  🌐 Anycast: 31
-  Unknown: 7
-  United States: 3
+  🌐 Anycast: 49
   Germany: 3
-  Russia: 1
-  France: 1
-  Poland: 1
+  Japan: 2
+  Finland: 1
+  Unknown: 1
+  Bulgaria: 1
+  Netherlands: 1
+  United States: 1
   Switzerland: 1
 
 Топ SNI:
-  cf.meiqiu816.top: 2
-  freenettunneling.sahanwickraramasinghe.tech: 2
-  barbered-mattocks.video-streams.org: 2
-  jp3.yohototo.top: 2
-  specialforces.asia: 2
-  site.check-looks.space: 2
-  cdn.study.golangwikito.cfd: 2
-  abibas.nl.eu.org: 2
-  piracy-android.video-streams.org: 2
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 2
+  smotrim.ru: 2
+  cdn.juk.su: 1
+  dream-66r.pages.dev: 1
+  subgift-cst.pages.dev: 1
+  vp21.cc.cd: 1
+  web-k3f9x2.pages.dev: 1
+  wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev: 1
+  v1n3.11676767.xyz: 1
+  guy.guyubai.dpdns.org: 1
+  v4-77j.pages.dev: 1
 
 Топ портов:
-  443: 30
+  443: 35
+  2083: 9
   8443: 6
-  2083: 4
   2096: 3
-  8444: 2
-  52784: 1
-  2053: 1
-  4443: 1
+  9443: 2
+  2053: 2
+  80: 1
+  2087: 1
+  4433: 1
 
 Топ схем:
-  vless: 48
+  vless: 60
 
 Топ transport:
-  ws: 35
-  xhttp: 6
-  tcp: 6
-  httpupgrade: 1
+  ws: 53
+  tcp: 3
+  xhttp: 2
+  grpc: 1
+  raw: 1
 
 Топ security:
-  tls: 39
-  reality: 9
+  tls: 54
+  reality: 6
 
 ────────────────────────────────────────────────────────────────────
 📊 lte
@@ -355,108 +393,113 @@ Unknown country: 7
 Всего конфигов: 25
 Уникальных строк: 25
 Уникальных host:port: 25
-Уникальных backend: 20
-Anycast: 19
+Уникальных backend: 24
+Anycast: 14
 Unknown country: 0
 
 Топ стран:
-  🌐 Anycast: 19
-  Germany: 3
-  Russia: 1
-  Japan: 1
+  🌐 Anycast: 14
+  Germany: 5
+  Japan: 3
   United States: 1
+  Switzerland: 1
+  Netherlands: 1
 
 Топ SNI:
-  jp3.yohototo.top: 2
-  cf.meiqiu816.top: 2
-  piracy-android.video-streams.org: 2
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 2
-  barbered-mattocks.video-streams.org: 2
-  lunex.zonexbest.xyz: 1
-  ru1.node.aleque.net: 1
-  tm-google-cloud-260151848748.europe-west3.run.app: 1
-  x9f2.guiming.net: 1
+  web-k3f9x2.pages.dev: 2
+  proxy.csctvawtfagent.com: 1
   lay-prairie-corporation-lines.trycloudflare.com: 1
+  j8zyajexutxs.gdzliieyu01s.workers.dev: 1
+  luzj8qe5u6zs.sahmad90128.workers.dev: 1
+  force-xn.lorqina.ir: 1
+  lunex.zonexbest.xyz: 1
+  jp3.yohototo.top: 1
+  sync.filecache.ru: 1
+  cdn.study.golangwikito.cfd: 1
 
 Топ портов:
-  443: 18
-  8443: 3
-  2083: 3
+  443: 20
+  2087: 1
   2096: 1
+  8443: 1
+  2053: 1
+  2083: 1
 
 Топ схем:
   vless: 25
 
 Топ transport:
-  ws: 24
-  xhttp: 1
+  ws: 22
+  xhttp: 3
 
 Топ security:
-  tls: 25
+  tls: 23
+  reality: 2
 
 ====================================================================
 🌍 GLOBAL SUMMARY
 ====================================================================
-Всего конфигов: 354
-Уникальных строк: 141
-Уникальных host:port: 63
-Уникальных backend: 125
-Anycast: 117
-Unknown country: 191
+Всего конфигов: 373
+Уникальных строк: 143
+Уникальных host:port: 143
+Уникальных backend: 136
+Anycast: 299
+Unknown country: 9
 
 Топ стран:
-  Unknown: 191
-  🌐 Anycast: 117
-  Germany: 12
-  United States: 12
-  Japan: 7
-  Russia: 4
-  Poland: 3
-  Switzerland: 3
-  France: 3
-  Finland: 2
+  🌐 Anycast: 299
+  Germany: 20
+  Japan: 17
+  United States: 11
+  Unknown: 9
+  Finland: 6
+  Netherlands: 4
+  Switzerland: 4
+  Bulgaria: 3
 
 Топ SNI:
-  jp3.yohototo.top: 12
-  freenettunneling.sahanwickraramasinghe.tech: 11
-  cf.meiqiu816.top: 9
-  barbered-mattocks.video-streams.org: 8
-  relieved-alexia-voice-google-7eb68f94.koyeb.app: 8
-  piracy-android.video-streams.org: 8
-  specialforces.asia: 7
-  site.check-looks.space: 7
-  cdn.study.golangwikito.cfd: 6
-  abibas.nl.eu.org: 6
-  ru1.node.aleque.net: 4
+  smotrim.ru: 8
+  proxy.csctvawtfagent.com: 8
+  web-k3f9x2.pages.dev: 7
+  jp3.yohototo.top: 6
+  cdn.juk.su: 4
+  sync.filecache.ru: 4
+  luzj8qe5u6zs.sahmad90128.workers.dev: 4
+  cdn.study.golangwikito.cfd: 4
   lay-prairie-corporation-lines.trycloudflare.com: 4
-  minimize-evenness.cdn-content.com: 4
-  lunex.zonexbest.xyz: 4
-  tm-google-cloud-260151848748.europe-west3.run.app: 4
+  force-xn.lorqina.ir: 4
+  10080-64e.pages.dev: 4
+  ahmad99hoseini.pages.dev: 4
+  worker3.fivon81984.workers.dev: 4
+  xtdp.akaram-5624-cba.workers.dev: 4
+  edge.yzkvm.top: 4
 
 Топ портов:
-  443: 128
-  8443: 23
-  2083: 16
-  2096: 12
-  8444: 8
-  4443: 3
-  52784: 3
-  2053: 3
+  443: 214
+  2083: 46
+  8443: 37
+  2096: 22
+  2053: 19
+  2087: 14
+  9443: 8
+  4433: 5
+  80: 4
   25268: 2
+  8444: 2
 
 Топ схем:
-  vless: 178
-  vmess: 156
-  hysteria2: 18
-  trojan: 2
+  vless: 363
+  trojan: 6
+  hysteria2: 4
 
 Топ transport:
-  tcp: 192
-  ws: 140
-  xhttp: 19
-  httpupgrade: 3
+  ws: 327
+  tcp: 22
+  xhttp: 16
+  raw: 4
+  grpc: 4
 
 Топ security:
-  tls: 165
-  none: 162
-  reality: 27
+  tls: 339
+  reality: 30
+  none: 4
